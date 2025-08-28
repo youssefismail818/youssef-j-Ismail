@@ -1,0 +1,116 @@
+{
+  "app": {
+    "title": "قصص وألوان - لبيع قصص الأطفال وكتب التلوين",
+    "brandName": "قصص وألوان"
+  },
+  "header": {
+    "products": "المنتجات",
+    "analytics": "التحليلات",
+    "contact": "تواصل معنا",
+    "addProduct": "أضف منتج",
+    "previewSite": "معاينة الموقع",
+    "adminPanel": "لوحة التحكم",
+    "selectLanguage": "اختر اللغة"
+  },
+  "hero": {
+    "title": "عالمك من القصص والألوان في انتظارك",
+    "subtitle": "اكتشف مجموعة سحرية من القصص الساحرة وكتب التلوين المبهجة، مثالية لإثارة الإبداع لدى العقول الشابة.",
+    "ctaExplore": "تصفح المجموعة",
+    "ctaContact": "تواصل معي"
+  },
+  "productList": {
+    "title": "مجموعتنا الإبداعية",
+    "subtitle": "عرض للقصص الجذابة والمغامرات الملونة التي جلبتها إلى الحياة.",
+    "emptyTitle": "الرف فارغ!",
+    "emptySubtitle": "بمجرد إضافة المنتجات، ستظهر هنا، منظمة حسب الفئة.",
+    "searchPlaceholder": "ابحث عن قصص أو كتب تلوين...",
+    "searchButton": "بحث",
+    "filterAll": "الكل",
+    "noProductsFoundTitle": "لم يتم العثور على منتجات",
+    "noProductsFoundSubtitle": "حاول تعديل معايير البحث أو التصفية."
+  },
+  "productCard": {
+    "edit": "تعديل",
+    "delete": "حذف",
+    "reviews": "مراجعات",
+    "copyProductLink": "نسخ رابط المنتج",
+    "copyStoreLink": "نسخ رابط المتجر",
+    "copied": "تم النسخ!",
+    "viewDetails": "عرض التفاصيل"
+  },
+  "productPage": {
+    "backToProducts": "العودة إلى كل المنتجات",
+    "buyNow": "اشتر الآن من GUMROAD",
+    "reviewsTitle": "مراجعات العملاء",
+    "noReviews": "لا توجد مراجعات لهذا المنتج حتى الآن.",
+    "addReviewTitle": "أترك مراجعة",
+    "yourNameLabel": "اسمك",
+    "yourNamePlaceholder": "مثال: جين دو",
+    "yourReviewLabel": "مراجعتك",
+    "yourReviewPlaceholder": "ما رأيك في هذا المنتج؟",
+    "yourRatingLabel": "تقييمك",
+    "submitReview": "إرسال المراجعة",
+    "alertAllFields": "يرجى ملء جميع الحقول وتقديم تقييم.",
+    "reviewSuccessMessage": "شكراً لك! تم إرسال مراجعتك.",
+    "shareOn": "شارك هذا المنتج",
+    "shareText": "ألقِ نظرة على \"{productName}\" في قصص وألوان!"
+  },
+  "addProductForm": {
+    "title": "إضافة منتج",
+    "productName": "اسم المنتج",
+    "productNamePlaceholder": "الغابة السحرية",
+    "price": "السعر ($)",
+    "pricePlaceholder": "9.99",
+    "description": "الوصف",
+    "descriptionPlaceholder": "أخبرنا عن إبداعك. في أي رحلة سحرية سيأخذنا؟",
+    "productImage": "صورة المنتج (اختياري)",
+    "imagePreviewAlt": "معاينة الصورة",
+    "removeImage": "إزالة الصورة",
+    "uploadClick": "انقر للتحميل",
+    "uploadDragDrop": "أو اسحب وأفلت",
+    "uploadFormats": "PNG, JPG, GIF بحجم يصل إلى 10 ميجابايت",
+    "category": "الفئة",
+    "gumroadLink": "رابط Gumroad",
+    "gumroadLinkPlaceholder": "https://username.gumroad.com/l/product",
+    "addButton": "إضافة المنتج",
+    "alertAllFields": "يرجى ملء جميع الحقول المطلوبة.",
+    "successMessage": "نجاح! تم إضافة منتجك."
+  },
+  "analytics": {
+    "title": "لوحة التحكم التحليلية",
+    "subtitle": "نظرة عامة كاملة على أداء منتجك.",
+    "siteVisits": "زيارات الموقع",
+    "totalViews": "مشاهدات المنتج",
+    "totalClicks": "نقرات Gumroad",
+    "totalSales": "إجمالي المبيعات",
+    "totalRevenue": "إجمالي الإيرادات",
+    "avgConversion": "متوسط التحويل",
+    "avgCtr": "متوسط نسبة النقر إلى الظهور",
+    "salesPerProduct": "المبيعات لكل منتج",
+    "viewsPerProduct": "المشاهدات لكل منتج",
+    "detailedBreakdown": "تفصيل المنتج المفصل",
+    "noDataTitle": "لا توجد بيانات لعرضها.",
+    "noDataSubtitle": "أضف منتجًا على الصفحة الرئيسية لبدء تتبع تحليلاته.",
+    "productNameHeader": "اسم المنتج",
+    "viewsHeader": "المشاهدات",
+    "clicksHeader": "النقرات",
+    "ctrHeader": "نسبة النقر إلى الظهور",
+    "salesHeader": "المبيعات",
+    "conversionRateHeader": "معدل التحويل",
+    "revenueHeader": "الإيرادات",
+    "noChartData": "لا توجد بيانات متاحة لهذا الرسم البياني."
+  },
+  "confirmationModal": {
+    "title": "تأكيد الحذف",
+    "message": "هل أنت متأكد أنك تريد حذف {productName}؟ لا يمكن التراجع عن هذا الإجراء.",
+    "cancel": "إلغاء",
+    "confirm": "حذف"
+  },
+  "footer": {
+    "copyright": "© {year} قصص وألوان. كل الحقوق محفوظة."
+  },
+  "categories": {
+    "stories_novels": "قصص وروايات",
+    "kids_coloring": "تلوين للأطفال"
+  }
+}

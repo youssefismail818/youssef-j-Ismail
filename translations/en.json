@@ -1,0 +1,116 @@
+{
+  "app": {
+    "title": "Stories & Colors - Sell Kids' Stories & Coloring Books",
+    "brandName": "Stories & Colors"
+  },
+  "header": {
+    "products": "Products",
+    "analytics": "Analytics",
+    "contact": "Contact",
+    "addProduct": "Add Product",
+    "previewSite": "Preview Site",
+    "adminPanel": "Admin Panel",
+    "selectLanguage": "Select language"
+  },
+  "hero": {
+    "title": "Your World of Stories & Colors Awaits",
+    "subtitle": "Discover a magical collection of enchanting stories and delightful coloring books, perfect for sparking creativity in young minds.",
+    "ctaExplore": "Explore Collection",
+    "ctaContact": "Contact Me"
+  },
+  "productList": {
+    "title": "Our Creative Collection",
+    "subtitle": "A showcase of captivating stories and colorful adventures we've brought to life.",
+    "emptyTitle": "The shelf is empty!",
+    "emptySubtitle": "Once products are added, they will appear here, organized by category.",
+    "searchPlaceholder": "Search for stories or coloring books...",
+    "searchButton": "Search",
+    "filterAll": "All",
+    "noProductsFoundTitle": "No Products Found",
+    "noProductsFoundSubtitle": "Try adjusting your search or filter criteria."
+  },
+  "productCard": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "reviews": "reviews",
+    "copyProductLink": "Copy Product Link",
+    "copyStoreLink": "Copy Store Link",
+    "copied": "Copied!",
+    "viewDetails": "View Details"
+  },
+  "productPage": {
+    "backToProducts": "Back to all products",
+    "buyNow": "Buy Now from GUMROAD",
+    "reviewsTitle": "Customer Reviews",
+    "noReviews": "This product doesn't have any reviews yet.",
+    "addReviewTitle": "Leave a Review",
+    "yourNameLabel": "Your Name",
+    "yourNamePlaceholder": "e.g. Jane Doe",
+    "yourReviewLabel": "Your Review",
+    "yourReviewPlaceholder": "What did you think of this product?",
+    "yourRatingLabel": "Your Rating",
+    "submitReview": "Submit Review",
+    "alertAllFields": "Please fill out all fields and provide a rating.",
+    "reviewSuccessMessage": "Thank you! Your review has been submitted.",
+    "shareOn": "Share This Product",
+    "shareText": "Check out \"{productName}\" on Stories & Colors!"
+  },
+  "addProductForm": {
+    "title": "Add Product",
+    "productName": "Product Name",
+    "productNamePlaceholder": "The Magical Forest",
+    "price": "Price ($)",
+    "pricePlaceholder": "9.99",
+    "description": "Description",
+    "descriptionPlaceholder": "Tell us about your creation. What magical journey will it take us on?",
+    "productImage": "Product Image (Optional)",
+    "imagePreviewAlt": "Image preview",
+    "removeImage": "Remove image",
+    "uploadClick": "Click to upload",
+    "uploadDragDrop": "or drag and drop",
+    "uploadFormats": "PNG, JPG, GIF up to 10MB",
+    "category": "Category",
+    "gumroadLink": "Gumroad Link",
+    "gumroadLinkPlaceholder": "https://username.gumroad.com/l/product",
+    "addButton": "Add Product",
+    "alertAllFields": "Please fill out all required fields.",
+    "successMessage": "Success! Your product has been added."
+  },
+  "analytics": {
+    "title": "Analytics Dashboard",
+    "subtitle": "A complete overview of your product performance.",
+    "siteVisits": "Site Visits",
+    "totalViews": "Product Views",
+    "totalClicks": "Gumroad Clicks",
+    "totalSales": "Total Sales",
+    "totalRevenue": "Total Revenue",
+    "avgConversion": "Avg. Conversion",
+    "avgCtr": "Average CTR",
+    "salesPerProduct": "Sales per Product",
+    "viewsPerProduct": "Views per Product",
+    "detailedBreakdown": "Detailed Product Breakdown",
+    "noDataTitle": "No data to display.",
+    "noDataSubtitle": "Add a product on the homepage to start tracking its analytics.",
+    "productNameHeader": "Product Name",
+    "viewsHeader": "Views",
+    "clicksHeader": "Clicks",
+    "ctrHeader": "CTR",
+    "salesHeader": "Sales",
+    "conversionRateHeader": "Conversion Rate",
+    "revenueHeader": "Revenue",
+    "noChartData": "No data available for this chart."
+  },
+  "confirmationModal": {
+    "title": "Confirm Deletion",
+    "message": "Are you sure you want to delete {productName}? This action cannot be undone.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "footer": {
+    "copyright": "© {year} Stories & Colors. All rights reserved."
+  },
+  "categories": {
+    "stories_novels": "Stories & Novels",
+    "kids_coloring": "Kids Coloring"
+  }
+}
